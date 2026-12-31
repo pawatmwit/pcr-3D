@@ -28,4 +28,6 @@ The parts are in `src/`. Edit them, then run `python3 src/build.py` to rebuild `
 
 Pawat Seritrakul, PhD. Built with Claude (Anthropic) under his supervision.
 
-The Taq polymerase shape comes from the Protein Data Bank, entry 3KTQ. The page loads three.js (MIT License) from a CDN and the Sarabun font (SIL Open Font License) from Google Fonts.
+## License
+
+Teaching content is under [CC BY-NC-SA 4.0](LICENSES/CC-BY-NC-SA-4.0.txt) and code is under the [MIT License](LICENSES/MIT.txt). See [LICENSE.md](LICENSE.md) for details, how to give credit, and third-party material.
